@@ -1,0 +1,71 @@
+[
+  {
+    "offline": {
+      "repo": "trust_boundary_repo",
+      "files_parsed": 2,
+      "chunks_indexed": 7,
+      "secrets_found": 5,
+      "secrets_recall_meets_expectation": true,
+      "gap_report": {
+        "readme": {
+          "status": "missing",
+          "path": null
+        },
+        "api_docs": {
+          "status": "not_applicable",
+          "route_count": 0
+        },
+        "architecture_diagram": {
+          "status": "missing",
+          "evidence": []
+        },
+        "data_model_docs": {
+          "status": "not_applicable"
+        }
+      },
+      "readme_status_matches_expectation": true,
+      "symbol_graph_nodes": 8,
+      "symbol_graph_edges": 6,
+      "diagram_consistent_with_graph": true,
+      "naive_fallback_file_count": 0
+    },
+    "llm_dependent": {
+      "note": "GROQ_API_KEY detected - implement hand-written QA pair checks here per Section 9.2"
+    }
+  },
+  {
+    "offline": {
+      "repo": "sample_repo",
+      "files_parsed": 1,
+      "chunks_indexed": 3,
+      "secrets_found": 0,
+      "secrets_recall_meets_expectation": null,
+      "gap_report": {
+        "readme": {
+          "status": "missing",
+          "path": null
+        },
+        "api_docs": {
+          "status": "missing",
+          "route_count": 2,
+          "evidence": []
+        },
+        "architecture_diagram": {
+          "status": "missing",
+          "evidence": []
+        },
+        "data_model_docs": {
+          "status": "not_applicable"
+        }
+      },
+      "readme_status_matches_expectation": true,
+      "symbol_graph_nodes": 3,
+      "symbol_graph_edges": 2,
+      "diagram_consistent_with_graph": true,
+      "naive_fallback_file_count": 0
+    },
+    "llm_dependent": {
+      "note": "GROQ_API_KEY detected - implement hand-written QA pair checks here per Section 9.2"
+    }
+  }
+]
